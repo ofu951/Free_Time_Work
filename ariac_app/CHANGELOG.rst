@@ -1,0 +1,30 @@
+^^^^^^^^^
+Changelog
+^^^^^^^^^
+
+2025.3.0 (2026-01-09)
+----------------------
+* Introduced new competition app interface with improved workflow
+* Added process manager for better process lifecycle management
+* Enhanced trial configuration dialogs
+* Updated scoring and logging system
+
+2025.2.1 (2025-12-05)
+----------------------
+
+
+2025.2.0 (2025-12-05)
+----------------------
+
+
+2025.1.2 (2025-09-26)
+----------------------
+* Prevent team names from having spaces in validation
+
+2025.1.1 (2025-09-19)
+----------------------
+
+
+2025.1.0 (2025-09-17)
+----------------------
+* Initial release

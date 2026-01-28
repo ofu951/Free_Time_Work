@@ -1,0 +1,12 @@
+#!/bin/bash
+# ur_description paketi için symlink oluşturma komutu
+# Bu komutu çalıştırın:
+# sudo mkdir -p /home/omer/ros2_ws/install/ur_description/share
+# sudo ln -sf /opt/ros/jazzy/share/ur_description /home/omer/ros2_ws/install/ur_description/share/ur_description
+
+echo "Lütfen şu komutları çalıştırın:"
+echo ""
+echo "sudo mkdir -p /home/omer/ros2_ws/install/ur_description/share"
+echo "sudo ln -sf /opt/ros/jazzy/share/ur_description /home/omer/ros2_ws/install/ur_description/share/ur_description"
+echo ""
+echo "Sonra simülasyonu tekrar çalıştırın!"
