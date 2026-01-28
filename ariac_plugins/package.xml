@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ariac_plugins</name>
+  <version>2025.3.0</version>
+  <description>Plugins for the ARIAC competition</description>
+  <maintainer email="joseph.fernandez@nist.gov">Joseph Fernandez</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>ariac_interfaces</depend>
+
+  <depend>ament_index_cpp</depend>
+  <depend>yaml-cpp</depend>
+  <depend>tinyxml2</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+
+  <test_depend>ament_cmake_gtest</test_depend>
+  <test_depend>ament_lint_auto</test_depend>
+
+</package>
